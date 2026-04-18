@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shaimae Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<!-- LOADER -->
+<div id="loader">
+  <h1>Loading...</h1>
+</div>
+
+<!-- CUSTOM CURSOR -->
+<div class="cursor"></div>
+
+<!-- PARTICLES -->
+<canvas id="particles"></canvas>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h2>Shaimae</h2>
+  <div>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-text">
+    <h1>Hi, I'm <span>Shaimae</span> 👋</h1>
+    <p>Étudiante en informatique decisionnelle & intelligence artificielle </p>
+    <button onclick="scrollToContact()">Contact Me</button>
+  </div>
+
+  <!-- بدلي الصورة -->
+  <img src="https://via.placeholder.com/250" alt="profile">
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    Je suis une étudiante passionnée par le développement web.
+    J’aime créer des sites modernes et interactifs.
+  </p>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2>Mes Projets</h2>
+
+  <div class="projects">
+    <div class="card">
+      <h3>To-Do App</h3>
+      <p>Application de gestion des tâches avec JavaScript</p>
+    </div>
+
+    <div class="card">
+      <h3>Weather App</h3>
+      <p>Application météo avec API</p>
+    </div>
+
+    <div class="card">
+      <h3>Recipe Site</h3>
+      <p>Site de recettes responsive</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <input type="text" placeholder="Your name"><br>
+  <input type="email" placeholder="Your email"><br>
+  <textarea placeholder="Your message"></textarea><br>
+  <button onclick="sendMessage()">Send</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Shaimae - All rights reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
